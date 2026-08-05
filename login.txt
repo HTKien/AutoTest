@@ -1,2 +1,3 @@
 automation script for logion
+htkien edit login 
 member A edit login
